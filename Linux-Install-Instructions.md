@@ -4,12 +4,13 @@
 - `chmod +x ./dotnet-install.sh`
 - `sudo ./dotnet-install.sh --channel 8.0 --runtime dotnet --install-dir /usr/share/dotnet`
 - `sudo nano /etc/profile.d/dotnet.sh`
--> `export DOTNET_ROOT=/usr/share/dotnet`
--> `export PATH=$PATH:/usr/share/dotnet`
+- Add the following content to it
+  - `export DOTNET_ROOT=/usr/share/dotnet`
+  - `export PATH=$PATH:/usr/share/dotnet`
 - `sudo chmod +x /etc/profile.d/dotnet.sh`
 - `source /etc/profile`
 - `dotnet --info`
--> Search for .NET Runtime 8.0.x
+- Search for .NET Runtime 8.0.x
 
 ## Download the latest release
 - Go to the [releases](https://github.com/Sella-GH/AzzyBot/releases) page
