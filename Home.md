@@ -4,10 +4,10 @@ We divided the wiki into three parts:
 
 - Linux
   - [Install Instructions](https://github.com/Sella-GH/AzzyBot/wiki/Linux-Install-Instructions)
-  - [UpdateInstructions](https://github.com/Sella-GH/AzzyBot/wiki/Linux-Update-Instructions)
+  - [Update Instructions](https://github.com/Sella-GH/AzzyBot/wiki/Linux-Update-Instructions)
 - Windows
   - [Install Instructions](https://github.com/Sella-GH/AzzyBot/wiki/Windows-Install-Instructions)
-  - [UpdateInstructions](https://github.com/Sella-GH/AzzyBot/wiki/Windows-Update-Instructions)
+  - [Update Instructions](https://github.com/Sella-GH/AzzyBot/wiki/Windows-Update-Instructions)
 - Miscellaneous
   - [Setting the settings](https://github.com/Sella-GH/AzzyBot/wiki/Misc-Settings)
   - [Customization](https://github.com/Sella-GH/AzzyBot/wiki/Misc-Customization)
