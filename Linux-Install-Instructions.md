@@ -33,7 +33,8 @@
 
 ### Run as registered service
 - `sudo nano /etc/systemd/system/AzzyBot.service`
-```[Unit]
+```
+[Unit]
 Description=AzzyBot
 [Service]
 WorkingDirectory=/path/to/AzzyBot
@@ -43,7 +44,8 @@ User=Azzy
 SyslogIdentifier=AzzyBot
 Environment=ASPNETCORE_ENVIRONMENT=Production
 [Install]
-WantedBy=multi-user.target```
+WantedBy=multi-user.target
+```
 - `sudo systemctl daemon-reload`
 - `sudo systemctl enable AzzyBot`
 - `sudo systemctl start AzzyBot`
