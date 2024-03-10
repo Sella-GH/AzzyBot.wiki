@@ -53,15 +53,17 @@ WantedBy=multi-user.target
 ## Let the bot be it's own user
 ### Add new user
 - `sudo adduser Azzy --allow-bad-names`
--> Five times ENTER
--> Y
+- Five times ENTER
+- Y
 
 ### Modify the sudoers file
 - `sudo visudo`
--> Add these lines under `# Allow members of group sudo to execute any command`
--> `%Azzy   ALL=NOPASSWD: /bin/systemctl restart discord_azzy`
--> `%Azzy   ALL=NOPASSWD: /bin/systemctl start discord_azzy`
--> `%Azzy   ALL=NOPASSWD: /bin/systemctl status discord_azzy`
--> `%Azzy   ALL=NOPASSWD: /bin/systemctl stop discord_azzy`
--> `%Azzy   ALL=NOPASSWD: /usr/bin/journalctl -u discord_azzy`
+- Add these lines under `# Allow members of group sudo to execute any command`
+```
+%Azzy   ALL=NOPASSWD: /bin/systemctl restart discord_azzy
+%Azzy   ALL=NOPASSWD: /bin/systemctl start discord_azzy
+%Azzy   ALL=NOPASSWD: /bin/systemctl status discord_azzy
+%Azzy   ALL=NOPASSWD: /bin/systemctl stop discord_azzy
+%Azzy   ALL=NOPASSWD: /usr/bin/journalctl -u discord_azzy
+```
 - Save via `CTRL + X` and `Y`
