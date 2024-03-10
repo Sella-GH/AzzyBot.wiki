@@ -18,9 +18,9 @@
 |Name|Description|Default|Required?|
 |-|-|-|-|
 |ActivateAzuraCast|Activate the AzuraCast Module (and require all settings noted here)|false|no|
-|AutomaticFileChangeCheck|Activates the AzuraCast check if some files have been added or removed|false|yes|
-|AutomaticServerPing|Activates a regular ping of the azuracast server|false|yes|
-|AutomaticUpdateCheck|Activates the AzuraCast Update check|false|yes|
+|AutomaticFileChangeCheck|Activates the AzuraCast check if some files have been added or removed|false|no|
+|AutomaticServerPing|Activates a regular ping of the azuracast server|false|no|
+|AutomaticUpdateCheck|Activates the AzuraCast Update check|false|no|
 |AzuraApiKey|API key of the AzuraCast music server|Empty|yes|
 |AzuraApiUrl|URL of the API from the AzuraCast music server|Empty|yes|
 |AzuraStationKey|Station ID of the station on the AzuraCast music server|0|yes|
@@ -31,7 +31,7 @@
 |Name|Description|Default|Required?|
 |-|-|-|-|
 |ActivateClubManagement|Activate the Club Management Module (and require all settings noted here)|false|no|
-|AutomaticClubClosingCheck|Activate the automatic club closing check during night time|false|yes|
+|AutomaticClubClosingCheck|Activate the automatic club closing check during night time|false|no|
 |ClubClosingTimeStart|Set the time when the club closing timer should start (24h system)|02:00:00|yes|
 |ClubClosingTimeEnd|Set the time when the club closing timer should end (24h system)|20:00:00|yes|
 |AzuraAllSongsPlaylist|Playlist ID for the All Songs playlist|0|yes|
