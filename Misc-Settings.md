@@ -24,8 +24,8 @@
 |AzuraApiKey|API key of the AzuraCast music server|Empty|yes|
 |AzuraApiUrl|URL of the API from the AzuraCast music server|Empty|yes|
 |AzuraStationKey|Station ID of the station on the AzuraCast music server|0|yes|
-|MusicRequestsChannelId|Discord Channel ID of the music request channel|0|yes|
-|OutagesChannelId|Discord Channel ID of the outages channel|0|yes|
+|MusicRequestsChannelId|Discord Channel ID of the music request channel (in combination with `music-requests get` command)|0|yes|
+|OutagesChannelId|Discord Channel ID of the outages channel (in case you have activated the Server Ping and/or Update Ping notifications)|0|yes|
 
 # Club Management
 |Name|Description|Default|Required?|
