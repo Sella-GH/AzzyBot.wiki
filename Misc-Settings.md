@@ -5,8 +5,8 @@
 |BotToken|Discord bot token from the developer portal|Empty|yes|
 |ServerId|Server ID of the server if Azzy will be only used in one|0|no|
 |OwnerUserId|Discord User ID of the server owner user, this user has access to anything|0|yes|
-|ErrorChannelId|Discord Channel ID of the error channel|0|yes|
-|AdminRoleId|Discord role ID of the Admin role|0|yes|
+|ErrorChannelId|Discord Channel ID of the error channel (in case bugs occur)|0|yes|
+|AdminRoleId|Discord role ID of the Admin role (in case there is one)|0|yes|
 |BotStatus|0 = Offline, 1 = Online, 2 = Idle, 4 = DoNotDistrub, 5 = Invisible|1|yes|
 |BotActivity|0 = Playing, 1 = Streaming, 2 = ListeningTo, 3 = Watching, 5 = Competing|2|yes|
 |BotDoing|Set your bot's doing via simple text|Music|yes|
