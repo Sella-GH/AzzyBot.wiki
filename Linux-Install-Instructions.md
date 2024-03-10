@@ -19,7 +19,7 @@
 - Unzip the file on your server
 
 ## Adjust the required settings to your likings
-- Get yourself an overview about all of the [settings](https://github.com/Sella-GH/AzzyBot/wiki/Settings)
+- Get yourself an overview about all of the [settings](https://github.com/Sella-GH/AzzyBot/wiki/Misc-Settings)
 - `nano /path/to/AzzyBot/appsettings.json`
 - Adjust all settings as you want
 - Save via `CTRL + X` and `Y`
