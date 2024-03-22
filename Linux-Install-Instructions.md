@@ -12,6 +12,9 @@
 - `dotnet --info`
 - Search for .NET Runtime 8.0.x
 
+## Install Adoptium OpenJDK Runtime 17 LTS
+- `apt install temurin-17-jre`
+
 ## Download the latest release
 - Go to the [releases](https://github.com/Sella-GH/AzzyBot/releases) page
 - Download the latest version called `release-linux-YOUR_ARCHITECTURE.zip`
