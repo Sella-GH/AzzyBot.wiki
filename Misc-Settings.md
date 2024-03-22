@@ -49,5 +49,5 @@
 |ActivateLyrics|Activate the command to use the feature to get the lyrics of the current played song|false|no|
 |AutoDisconnect|Activate the auto disconnect feature so the bot leaves the channel after the give minutes in the option lower this one|true|no|
 |AutoDisconnectTime|Set the time when the bot should disconnect the channel if nothing was played (in minutes)|5|no|
-|MountPointStub|Set the mount point of AzuraCast to which the bot should join and play music from|Empty|yes|
+|MountPointStub|Set the mount point of AzuraCast to which the bot should join and play music from, example: "azuratest_radio/radio.mp3"|Empty|yes|
 |DeleteLavalinkLogs|Delete the logs from lavalink when the bot shuts down|false|no|
