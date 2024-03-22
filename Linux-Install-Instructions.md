@@ -12,7 +12,7 @@
 - `dotnet --info`
 - Search for .NET Runtime 8.0.x
 
-## Install Adoptium OpenJDK Runtime 17 LTS
+## Install Adoptium OpenJDK Runtime 17 LTS (only do this if you want to use the MusicStreaming module)
 - `apt install temurin-17-jre`
 
 ## Download the latest release
