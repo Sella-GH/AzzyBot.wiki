@@ -16,6 +16,7 @@ Open one of the following files:
 * `AzzyBot/Customization/AzuraCast/AzuraCastStrings.json`
 * `AzzyBot/Customization/ClubManagement/ClubManagementStrings.json`
 * `AzzyBot/Customization/Core/CoreStrings.json`
+* `AzzyBot/Customization/MusicStreaming/MusicStreaming.json`
 
 Change the desired line(s) you want to change.
 
