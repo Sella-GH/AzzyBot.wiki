@@ -66,10 +66,10 @@ WantedBy=multi-user.target
 - `sudo visudo`
 - Add these lines under `# Allow members of group sudo to execute any command`
 ```
-%Azzy   ALL=NOPASSWD: /bin/systemctl restart discord_azzy
-%Azzy   ALL=NOPASSWD: /bin/systemctl start discord_azzy
-%Azzy   ALL=NOPASSWD: /bin/systemctl status discord_azzy
-%Azzy   ALL=NOPASSWD: /bin/systemctl stop discord_azzy
-%Azzy   ALL=NOPASSWD: /usr/bin/journalctl -u discord_azzy
+%Azzy   ALL=NOPASSWD: /bin/systemctl restart AzzyBot
+%Azzy   ALL=NOPASSWD: /bin/systemctl start AzzyBot
+%Azzy   ALL=NOPASSWD: /bin/systemctl status AzzyBot
+%Azzy   ALL=NOPASSWD: /bin/systemctl stop AzzyBot
+%Azzy   ALL=NOPASSWD: /usr/bin/journalctl -u AzzyBot
 ```
 - Save via `CTRL + X` and `Y`
