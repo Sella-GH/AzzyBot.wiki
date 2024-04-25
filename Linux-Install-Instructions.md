@@ -26,9 +26,10 @@
 
 ## Adjust the required settings to your likings
 - Get yourself an overview about all of the [settings](https://github.com/Sella-GH/AzzyBot/wiki/Misc-Settings)
-- `nano /path/to/AzzyBot/appsettings.json`
+- `nano /path/to/AzzyBot/Settings/appsettings.json`
 - Adjust all settings as you want
 - Save via `CTRL + X` and `Y`
+- If you feel the need, get an overview about the full customization stuff we provide: [follow me](https://github.com/Sella-GH/AzzyBot/wiki/Misc-Customization)
 
 ## Start the bot
 ### Run normally
