@@ -9,9 +9,9 @@
 |OwnerUserId|Discord User ID of the server owner user, this user has access to anything.|0|yes|
 |ErrorChannelId|Discord Channel ID of the error channel (in case bugs occur).|0|yes|
 |AdminRoleId|Discord role ID of the Admin role (in case there is one).|0|yes|
-|BotStatus|0 = Offline, 1 = Online, 2 = Idle, 4 = DoNotDistrub, 5 = Invisible|1|yes|
-|BotActivity|0 = Playing, 1 = Streaming, 2 = ListeningTo, 3 = Watching, 5 = Competing|2|yes|
-|BotDoing|Set your bot's doing via simple text.|Music|yes|
+|BotStatus|0 = Offline, 1 = Online, 2 = Idle, 4 = DoNotDistrub, 5 = Invisible|1|no|
+|BotActivity|0 = Playing, 1 = Streaming, 2 = ListeningTo, 3 = Watching, 5 = Competing|2|no|
+|BotDoing|Set your bot's doing via simple text.|Music|no|
 |BotStreamUrl|Set your bot's streaming URL when Streaming is used.|Empty|no|
 |Logo URL|Sets the logo of your own server, station or anything.|Empty|no|
 |DisplayChangelog|Set to `true` if you want to see the changelog of Azzy.|true|no|
@@ -24,7 +24,7 @@
 |-|-|-|-|
 |ActivateAzuraCast|Set to `true` if you want to activate the AzuraCast Module (and require all settings noted here).|false|no|
 |AzuraApiKey|API key of the AzuraCast server.|Empty|yes|
-|AzuraApiUrl|URL of the API from the AzuraCast server.|Empty|yes|
+|AzuraApiUrl|URL of the API from the AzuraCast server. Example: https://demo.azuracast.com/api|Empty|yes|
 |AzuraStationKey|Station ID of the station on the AzuraCast server.|0|yes|
 |IPv6Available|Set to `true` if the server is also reachable over IPv6.|true|no|
 |MusicRequestsChannelId|Discord Channel ID of the music request channel (in combination with `music-requests get` command).|0|yes|
