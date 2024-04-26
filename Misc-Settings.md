@@ -11,10 +11,10 @@
 |BotDoing|Set your bot's doing via simple text.|Music|yes|
 |BotStreamUrl|Set your bot's streaming URL when Streaming is used.|Empty|no|
 |Logo URL|Sets the logo of your own server, station or anything.|Empty|no|
-|UpdaterCheckInterval|Set the interval of automatic update checks in days.|1|yes|
-|UpdaterDisplayChangelog|Set to `true` if you want to see the changelog of Azzy.|true|no|
-|UpdaterDisplayInstructions|Set to `true` if you want to see instructions on how to update Azzy.|true|no|
-|UpdaterMessageChannelId|Set the channel where the bot should post it's update messages. If it's 0 the bot will determine the channel by itself.|0|yes|
+|DisplayChangelog|Set to `true` if you want to see the changelog of Azzy.|true|no|
+|DisplayInstructions|Set to `true` if you want to see instructions on how to update Azzy.|true|no|
+|CheckInterval|Set the interval of automatic update checks in days.|1|yes|
+|MessageChannelId|Set the channel where the bot should post it's update messages. If it's 0 the bot will determine the channel by itself.|0|yes|
 
 # AzuraCast
 |Name|Description|Default|Required?|
