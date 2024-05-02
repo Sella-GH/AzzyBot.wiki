@@ -29,3 +29,14 @@
 ## Stop the bot
 - Go into the root directory where you extracted the docker.zip
 - Execute the following command `docker compose down`
+
+## Release version change
+> [!WARNING]
+> Even though this *is* possible I **do not** recommend it! Continue at your own risk! There will be **no** support for older minor versions (1.9.x) when a newer (1.10.x) is available!
+
+If you, somehow, get the feeling you want to stay on your current minor version forever (not recommended at all!), you can change the `docker-compose.yml` so it's only pulling the latest image of your minor version.
+
+Just change this:
+`image: sellagh/azzybot:latest`
+to this:
+`image: sellagh/azzybot:rel-1.9.x`
