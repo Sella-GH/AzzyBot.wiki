@@ -14,7 +14,7 @@
 
 ## Install Adoptium OpenJDK Runtime 17 LTS
 > [!IMPORTANT]  
-> Only do this if you want to use the MusicStreaming module!
+> Only do this if you want to use the [Music Streaming](https://github.com/Sella-GH/AzzyBot/wiki/Music-Streaming) module!
 
 - `apt install temurin-17-jre`
 
