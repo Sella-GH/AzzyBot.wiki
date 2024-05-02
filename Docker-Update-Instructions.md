@@ -8,7 +8,7 @@
   - In the future this will be automated but right now it's not possible
 
 > [!IMPORTANT]  
-> Only do the following steps if a file ending with .json or .yml was changed!
+> Only do the following steps if a file ending with `.json` or `.yml` was changed! This is mostly outlined in the `Breaking Changes` section!
 
 - Download the latest version called `release-docker.zip`
 - Upload the file to the server
