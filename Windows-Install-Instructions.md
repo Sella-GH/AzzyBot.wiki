@@ -6,7 +6,7 @@
 
 ## Install Adoptium OpenJDK Runtime 17 LTS (x64 only!)
 > [!IMPORTANT]
-> Only do this if you want to use the MusicStreaming module!
+> Only do this if you want to use the [Music Streaming](https://github.com/Sella-GH/AzzyBot/wiki/Music-Streaming) module!
 
 - Download the latest OpenJDK Runtime 17 LTS JRE version as .MSI from https://adoptium.net/temurin/releases/?os=windows&version=17&package=jre&arch=x64
 - Execute the downloaded installer
