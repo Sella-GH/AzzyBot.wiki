@@ -1,4 +1,4 @@
-> [!IMPORTANT]
+> [!TIP]
 > If the setting is required to be changed, then `Required?` is a `yes`!
 
 # Core
