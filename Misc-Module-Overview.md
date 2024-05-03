@@ -1,5 +1,8 @@
 # Module overview
 ## Core
+> [!IMPORTANT]
+> This module is a must-have otherwise the bot won't work!
+
 ### What's this?
 The Core Module is the "base" module which is the absolute minimum of modules you have to activate. It brings general stuff for other modules which depend on it (like WebRequests).
 
