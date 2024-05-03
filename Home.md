@@ -14,5 +14,6 @@ We divided the wiki into four parts:
 - Miscellaneous
   - [Customization](https://github.com/Sella-GH/AzzyBot/wiki/Misc-Customization)
   - [Docker vs native](https://github.com/Sella-GH/AzzyBot/wiki/Misc-Docker)
+  - [Module Overview](https://github.com/Sella-GH/AzzyBot/wiki/Misc-Module-Overview)
   - [Recognize Azzy in AzuraCast](https://github.com/Sella-GH/AzzyBot/wiki/Misc-Recognizing-Azzy)
   - [Setting the settings](https://github.com/Sella-GH/AzzyBot/wiki/Misc-Settings)
