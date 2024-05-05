@@ -24,6 +24,9 @@
 - Adjust all settings as you want
 - Save the file
 
+## Do the post-install-steps
+- Follow the instructions here: https://github.com/Sella-GH/AzzyBot/wiki/After%E2%80%90Install-Steps
+
 ## Start the bot
 ### Run normally
 - Execute the `AzzyBot.exe`
