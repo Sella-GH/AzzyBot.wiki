@@ -31,6 +31,9 @@
 - Save via `CTRL + X` and `Y`
 - If you feel the need, get an overview about the full customization stuff we provide: [follow me](https://github.com/Sella-GH/AzzyBot/wiki/Misc-Customization)
 
+## Do the post-install-steps
+- Follow the instructions here: https://github.com/Sella-GH/AzzyBot/wiki/After%E2%80%90Install-Steps
+
 ## Start the bot
 ### Run normally
 - `dotnet AzzyBot.dll`
