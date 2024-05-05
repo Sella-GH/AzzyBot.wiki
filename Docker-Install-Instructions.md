@@ -16,6 +16,9 @@
 - Adjust all settings as you want
 - Save via `CTRL + X` and `Y`
 
+## Do the post-install-steps
+- Follow the instructions here: https://github.com/Sella-GH/AzzyBot/wiki/After%E2%80%90Install-Steps
+
 ## Start the bot
 - Go into the root directory where you extracted the docker.zip
 - Execute the following command
