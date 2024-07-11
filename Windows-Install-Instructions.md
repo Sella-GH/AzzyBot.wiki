@@ -4,11 +4,11 @@
 - Execute the downloaded installer
 - Check if there's a folder called `8.0.x` in `C:\Program Files\dotnet\shared\Microsoft.NETCore.App`
 
-## Install Adoptium OpenJDK Runtime 17 LTS (x64 only!)
+## Install Adoptium OpenJDK Runtime 21 LTS (x64 only!)
 > [!IMPORTANT]
 > Only do this if you want to use the [Music Streaming](https://github.com/Sella-GH/AzzyBot/wiki/Music-Streaming) module!
 
-- Download the latest OpenJDK Runtime 17 LTS JRE version as .MSI from https://adoptium.net/temurin/releases/?os=windows&version=17&package=jre&arch=x64
+- Download the latest OpenJDK Runtime 21 LTS JRE version as .MSI from https://adoptium.net/temurin/releases/?os=windows&version=21&package=jre&arch=x64
 - Execute the downloaded installer
 - Check if there's a folder called `Eclipse Adoptium` in `C:\Program Files`
 
