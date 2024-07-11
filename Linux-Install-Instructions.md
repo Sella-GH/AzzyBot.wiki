@@ -12,11 +12,11 @@
 - `dotnet --info`
 - Search for .NET Runtime 8.0.x
 
-## Install Adoptium OpenJDK Runtime 17 LTS
+## Install Adoptium OpenJDK Runtime 21 LTS
 > [!IMPORTANT]  
 > Only do this if you want to use the [Music Streaming](https://github.com/Sella-GH/AzzyBot/wiki/Music-Streaming) module!
 
-- `apt install temurin-17-jre`
+- `apt install temurin-21-jre`
 
 ## Download the latest release
 - Go to the [releases](https://github.com/Sella-GH/AzzyBot/releases) page
