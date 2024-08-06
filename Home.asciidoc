@@ -1,4 +1,4 @@
-Welcome to the wiki of [AzzyBot](https://github.com/Sella-GH/AzzyBot)!
+Welcome to the wiki of link:https://github.com/Sella-GH/AzzyBot[AzzyBot]!
 
 We divided the wiki into multiple parts:
 
