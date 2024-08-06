@@ -1,4 +1,3 @@
-# Docker compose file settings
 ## AzzyBot
 |Name|Description|Default|Required?|
 |-|-|-|-|
