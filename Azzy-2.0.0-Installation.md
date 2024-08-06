@@ -1,5 +1,6 @@
 ## Set the settings
 - Check out the [docker compose](./Azzy-2.0.0-Docker-Compose-Settings) settings to see if you can change your timezone (only used by log entries).
+- Check out the [AzzyBot](./Azzy-2.0.0-AzzyBot-Settings) settings to see if there is anything of interest to you.
 
 ## Start the bot
 - Go into the root directory where you extracted the docker.zip
