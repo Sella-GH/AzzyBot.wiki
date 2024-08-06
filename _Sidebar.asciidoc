@@ -30,5 +30,5 @@
 .Miscellaneous
 [%collapsible]
 ====
-. link:./Recognizing-Azzy-In-AzuraCast[Recognizing Azzy In AzuraCast]
+* link:./Recognizing-Azzy-In-AzuraCast[Recognizing Azzy In AzuraCast]
 ====
