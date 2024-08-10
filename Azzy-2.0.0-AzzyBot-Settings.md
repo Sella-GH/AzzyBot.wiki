@@ -33,12 +33,14 @@ Look inside the AzzyBot/Settings folder
 
 ### Music Streaming
 |Name|Description|Default|Required?|
+|-|-|-|-|
 |LavalinkHost|If you use an existing lavalink host, enter the Hostname or IP.|null|no|
 |LavalinkPort|If you use an existing lavalink host, enter the port.|null|no|
 |LavalinkPassword|If you use an existing lavalink host, enter the passphrase.|null|no|
 
 ### Integrated Updater
 |Name|Description|Default|Required?|
+|-|-|-|-|
 |DisplayChangelog|Set to `true` if you want to see the changelog of Azzy changes when a new release is published.|true|yes|
 |DisplayInstructions|Set to `true` if you want to see instructions on how to update Azzy when a new release is published.|true|yes|
 
