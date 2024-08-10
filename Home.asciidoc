@@ -35,4 +35,5 @@ We divided the wiki into multiple parts:
 [%collapsible]
 ====
 * link:./Recognizing-Azzy-In-AzuraCast[Recognizing Azzy In AzuraCast]
+* link:./AzuraCast-API-Key-required-permissions[Required AzuraCast API Key Permissions]
 ====
