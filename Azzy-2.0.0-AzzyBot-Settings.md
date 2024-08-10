@@ -48,4 +48,4 @@ Look inside the AzzyBot/Settings folder
 You will find a file like [this](https://github.com/Sella-GH/AzzyBot/blob/main/src/AzzyBot.Bot/Settings/AzzyBotSettings-Docker.json) there.
 This file was slimmed out to the only necessary settings which are needed to run the bot.
 
-If you use an already set up database or lavalink server in another container, then you have to change the settings accordingly. Use [this file]() instead as it gives you all the needed settings to get the bot running there.
+If you use an already set up database or lavalink server in another container, then you have to change the settings accordingly. Use [this file](https://github.com/Sella-GH/AzzyBot/blob/main/src/AzzyBot.Bot/Settings/AzzyBotSettings.json) instead as it gives you all the needed settings to get the bot running there.
