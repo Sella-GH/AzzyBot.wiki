@@ -62,7 +62,7 @@ For an overview of the API endpoints the bot accesses, see below:
 <details>
   <summary>API Endpoints</summary>
 
-  ### Administrative Endpoints
+  #### Administrative Endpoints
   <ul>
     <li>/api/admin/logs</li>
     <li>/api/admin/log/id</li>
@@ -73,7 +73,7 @@ For an overview of the API endpoints the bot accesses, see below:
     <li>/api/admin/updates</li>
   </ul>
 
-  ### Station Endpoints
+  #### Station Endpoints
   <ul>
     <li>/api/station/id/history</li>
     <li>/api/station/id/playlists</li>
