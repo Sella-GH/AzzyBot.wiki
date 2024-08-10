@@ -2,7 +2,7 @@
 In AzzyBot 2.0 you can use up to two API keys per station. Why this? You may ask - easy!
 
 >[!IMPORTANT]
->I strongly recommend you to create an own user and own role just for the bot! Therefore you can monitor inside the Audit Log what the bot does. This is a very important step for the security of your instance.
+>I strongly recommend you to create a dedicated user and role just for the bot! In this way you can monitor in the Audit Log what the bot does. This is a very important step for the security of your instance.
 
 ### The Admin API Key
 The first API key is used to manage general administrative things of your instance and your stations. Like...
