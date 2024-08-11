@@ -2,7 +2,7 @@ Welcome to the wiki of link:https://github.com/Sella-GH/AzzyBot[AzzyBot]!
 
 We divided the wiki into multiple parts:
 
-.Version 2.0.0 - PREVIEW VERSION
+.Version 2.0.0
 [%collapsible]
 ====
 * link:./Pre‐Installation-Steps[Pre-Installation]
