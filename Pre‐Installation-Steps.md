@@ -14,6 +14,7 @@
 - Extract the file and delete it
 - Transfer ownership of this folder recursively to the newly created user
 - Set the permissions of the folder recursively to 777
+- Set additionally the permissions of the folder recursively to a+rw
 
 ## Create a new bot account
 - Navigate to https://discord.com/developers/applications
