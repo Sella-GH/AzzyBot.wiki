@@ -32,4 +32,5 @@
 ====
 * link:./Recognizing-Azzy-In-AzuraCast[Recognizing Azzy In AzuraCast]
 * link:./AzuraCast-API-Key-required-permissions[Required AzuraCast API Key Permissions]
+* link:./Setup-instructions[Setup Instructions For Servers]
 ====
