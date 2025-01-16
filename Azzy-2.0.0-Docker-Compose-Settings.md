@@ -4,6 +4,12 @@
 |FORCE_DEBUG|Forces debug logging to be active (not recommended for production scenarios).|false|no|
 |SKIP_WAITING|Forces the bot to wait for the database or lavalink to start up (this can lead to errors if the services are not running yet).|false|no|
 |TZ|Your specified timezone for log entries (doesn't matter for anything else, otherwise UTC will be used). Defaults to CET/CEST|Europe/Berlin|no|
+|LOG_RETENTION_DAYS|Define how many days the logs should be kept|7|no|
+
+### Hidden Settings
+|Name|Description|Default|
+|-|-|-|
+|FORCE_TRACE|Forces trace logging to be active (this _does_ reveal sensitive information - be cautious!).|false|
 
 ## AzzyBot-Db
 |Name|Description|Default|Required?|
