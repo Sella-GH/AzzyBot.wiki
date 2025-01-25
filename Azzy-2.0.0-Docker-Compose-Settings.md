@@ -10,7 +10,6 @@
 |Name|Description|Default|
 |-|-|-|
 |FORCE_TRACE|Forces trace logging to be active (this _does_ reveal sensitive information - be cautious!).|false|
-|LOG_LEVEL|Valid options are: Trace, Debug, Information, Warning, Error, Critical, None|false|
 
 ## AzzyBot-Db
 |Name|Description|Default|Required?|
