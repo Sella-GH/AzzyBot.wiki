@@ -10,8 +10,6 @@ Look inside the AzzyBot/Settings folder
 |ServerId|The server id of the future administrative server.|0|yes|
 |ErrorChannelId|The channel id of the general error channel.|0|yes|
 |NotificationChannelId|The channel id of the general notification channel.|0|yes|
-|LogRetentionDays|Define how many days logs should be kept after a restart.|7|yes|
-|LogLevel|How much should be logged. Valid options are: Trace, Debug, Information, Warning, Error, Critical, None|Information|false|
 
 ### Database
 |Name|Description|Default|Required?|
