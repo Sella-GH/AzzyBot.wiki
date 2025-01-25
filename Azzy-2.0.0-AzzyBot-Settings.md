@@ -11,7 +11,7 @@ Look inside the AzzyBot/Settings folder
 |ErrorChannelId|The channel id of the general error channel.|0|yes|
 |NotificationChannelId|The channel id of the general notification channel.|0|yes|
 |LogRetentionDays|Define how many days logs should be kept after a restart.|7|yes|
-|LogLevel|Valid options are: Trace, Debug, Information, Warning, Error, Critical, None|Information|false|
+|LogLevel|How much should be logged. Valid options are: Trace, Debug, Information, Warning, Error, Critical, None|Information|false|
 
 ### Database
 |Name|Description|Default|Required?|
