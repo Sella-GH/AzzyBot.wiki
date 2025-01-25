@@ -1,4 +1,7 @@
 ## Setup AzzyBot On Your Server
+### Accept legals
+- Firstly you need to accept the legals by running the `legals accept-legals` command
+
 ### General Configuration
 - Run the `config modify-core` command with all possible optional parameters (if needed)
 
