@@ -2,7 +2,7 @@
 |Name|Description|Default|Required?|
 |-|-|-|-|
 |FORCE_DEBUG|Forces debug logging to be active (not recommended for production scenarios).|false|no|
-|SKIP_WAITING|Forces the bot to wait for the database or lavalink to start up (this can lead to errors if the services are not running yet).|false|no|
+|SKIP_WAITING|Forces the bot to skip the waiting for the database or Lavalink to start up (this can lead to errors if the services are not running yet).|false|no|
 |TZ|Your specified timezone for log entries (doesn't matter for anything else, otherwise UTC will be used). Defaults to CET/CEST|Europe/Berlin|no|
 |LOG_RETENTION_DAYS|Define how many days the logs should be kept|7|no|
 
