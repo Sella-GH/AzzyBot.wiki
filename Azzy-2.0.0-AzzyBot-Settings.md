@@ -23,10 +23,12 @@ Look inside the AzzyBot/Settings folder
 |DatabaseName|If you use an existing database host, enter the database name.|string|null|no|
 |UseSsl|Decide if you want to encrypt your database connection with SSL.|bool|null|no|
 |SslMode|Decide which SSL Mode to use. Available Options: Disable, Allow, Prefer, Require, VerifyCA, VerifyFull|string|Prefer|no|
-|SslRootCert|Specify the path to the root CA certificate of your server, if it's not installed on your machine.|string|null|no|
-|SslCert|Specify the path to the client certificate of your machine.|string|null|no|
+|SslRootCert|Specify the name of the root CA certificate of your server, if it's not installed on your machine.|string|null|no|
+|SslCert|Specify the name of the client certificate of your machine.|string|null|no|
 |SslPassword|Specify the password of the client certificate you used above.|string|null|no|
 |SslNegotiation|If you use PostgreSQL 17 and above you can specify `direct` here, otherwise leave it as is.|string|postgres|no|
+
+If you have specified a value for `SslRootCert` or `SslCert`, put your certificate file in the `AzzyBot\Certificates` folder of the downloaded docker.zip!
 
 ### Discord Status
 |Name|Description|Type|Default|Required?|
