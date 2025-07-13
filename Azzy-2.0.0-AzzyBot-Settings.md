@@ -21,6 +21,7 @@ Look inside the AzzyBot/Settings folder
 |User|If you use an existing database host, enter the user.|string|null|no|
 |Password|If you use an existing database host, enter the password of the user.|string|null|no|
 |DatabaseName|If you use an existing database host, enter the database name.|string|null|no|
+|DatabaseVersion|Specify this if you want tailored SQL commands strictly optimized for your database version. Remember that the version must be entered like this: "15.0"|Version|null|no|
 |UseSsl|Decide if you want to encrypt your database connection with SSL.|bool|null|no|
 |SslMode|Decide which SSL Mode to use. Available Options: Disable, Allow, Prefer, Require, VerifyCA, VerifyFull|string|Prefer|no|
 |SslRootCert|Specify the name of the root CA certificate of your server, if it's not installed on your machine.|string|null|no|
