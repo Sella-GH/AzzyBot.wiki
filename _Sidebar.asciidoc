@@ -1,3 +1,5 @@
+link:./[Home]
+
 .Version 2.x.x
 [%collapsible]
 ====
