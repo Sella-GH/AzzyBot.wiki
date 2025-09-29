@@ -10,6 +10,7 @@ Look inside the AzzyBot/Settings folder
 |ServerId|The server id of the future administrative server.|number|0|yes|
 |ErrorChannelId|The channel id of the general error channel.|number|0|yes|
 |NotificationChannelId|The channel id of the general notification channel.|number|0|yes|
+|BotAnnouncementChannelId|The channel id where the bot will place a copy of the message sent by `admin send-bot-wide-message`.|number|0|no|
 
 ### Database
 |Name|Description|Type|Default|Required?|
