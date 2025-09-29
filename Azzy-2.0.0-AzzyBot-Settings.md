@@ -1,4 +1,7 @@
 # AzzyBotSettings-Docker.json
+> [!IMPORTANT]  
+> This wiki page is always up-to-date for the newest AzzyBot version! In older versions you may not be able to use all settings which are described here.
+
 ## Where to find
 Look inside the AzzyBot/Settings folder
 
